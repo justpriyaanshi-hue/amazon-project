@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <h2 class="logo-text">amazon<span>.clone</span></h2>
+            </div>
+
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="nav-signin">
+                <p class="nav-top text-light">Hello, sign in</p>
+                <p class="nav-bottom">Account & Lists</p>
+            </div>
+
+            <div class="nav-orders">
+                <p class="nav-top text-light">Returns</p>
+                <p class="nav-bottom">& Orders</p>
+            </div>
+
+            <div class="nav-cart" id="cart-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+                <p class="nav-bottom">Cart</p>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <div class="hero-msg">
+                <p>You are on amazon.clone. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to go to amazon.in</a></p>
+            </div>
+        </div>
+
+        <div class="shop-section">
+            <div class="box">
+                <div class="box-content">
+                    <h3>Deals on Electronics</h3>
+                    <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500');"></div>
+                    <p class="price">$149.99</p>
+                    <button class="add-to-cart-btn" data-product="Premium Headphones">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h3>Fitness & Outdoors</h3>
+                    <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=500');"></div>
+                    <p class="price">$29.99</p>
+                    <button class="add-to-cart-btn" data-product="Smart Fitness Watch">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h3>Home & Kitchen</h3>
+                    <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1527018601619-a508a2be00cd?w=500');"></div>
+                    <p class="price">$89.00</p>
+                    <button class="add-to-cart-btn" data-product="Coffee Maker">Add to Cart</button>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h3>Fashion Trends</h3>
+                    <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=500');"></div>
+                    <p class="price">$35.50</p>
+                    <button class="add-to-cart-btn" data-product="Classic Denim Jacket">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
